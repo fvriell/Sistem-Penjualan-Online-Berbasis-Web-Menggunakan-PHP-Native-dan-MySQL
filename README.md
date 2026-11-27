@@ -133,4 +133,4 @@ Buka **http://localhost/login.php** lalu login.
 
 ## 👤 Author
 
-**Gerald Raja** — Project portofolio.
+**Gerald Feliq Vriedo Lapian** 
