@@ -65,7 +65,6 @@ jadi jika stok tidak cukup atau terjadi error, tidak ada data yang tersimpan set
 ├── uploads/produk/ # Gambar produk hasil upload
 ├── login.php  register.php  logout.php
 ├── database.sql    # Skema database
-└── tambah_status_transaksi.sql   # Update kolom status transaksi
 ```
 
 ---
